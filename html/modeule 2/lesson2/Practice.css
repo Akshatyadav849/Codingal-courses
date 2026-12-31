@@ -1,0 +1,24 @@
+#Spacepage{
+color: blueviolet;
+}
+#Facts{
+    color: aqua;
+}
+body{
+    background-color: blue;
+    background-image: -moz-linear-gradient(to right purple,coral);
+    background-repeat: no repeat;
+    background-size: Content;
+}
+#Sun{
+    height: 60px ;
+    width: 60px ;
+     border-radius: 50%;
+    background-color: azure;
+    animation: Twinkle 2s infinite alternate;
+}
+@keyframes Twinkle {
+    from {background-color:yellow;}
+    to {background-color: azure;}
+}
+
